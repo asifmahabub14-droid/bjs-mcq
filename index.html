@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<title>সংবিধান MCQ পরীক্ষা</title>
+<meta name="description" content="বাংলাদেশের সংবিধানের ওপর MCQ পরীক্ষা: সময় ধরে পরীক্ষা, সঙ্গে সঙ্গে ফলাফল ও ব্যাখ্যা।">
+<meta property="og:title" content="সংবিধান MCQ পরীক্ষা">
+<meta property="og:description" content="সময় ধরে পরীক্ষা দিন, সঙ্গে সঙ্গে ফলাফল ও ব্যাখ্যা দেখুন।">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE everyday study, calm under exam pressure
+   IDEA the printed pink OMR answer sheet every Bangladeshi examinee knows
+   PICTURE the sheet itself: a strip of numbered bubbles that fill as you answer, then mark right and wrong
+   COLOUR OMR pink ground, magenta ink, graphite for filled bubbles; TYPE Hind Siliguri throughout
+   LAYOUT one column; today's sheet first, then the exam list, then the scoreboard */
+:root{color-scheme:light dark;--bg:light-dark(#ffe3ec,#240d17);--paper:light-dark(#fff,#34141f);--ink:light-dark(#2b0d18,#ffe9f0);--soft:light-dark(#74404f,#dba5b7);--line:light-dark(#eba3bb,#7b3a51);--mag:light-dark(#b5124f,#ff7fa9);--on:light-dark(#fff,#2b0d18);--fill:light-dark(#26262b,#fff0f5);--ok:light-dark(#0b6b3a,#6fdca0);--bad:light-dark(#b3261e,#ff9a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Siliguri",FreeSans,"Noto Sans Bengali",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:auto;padding:28px 16px 64px}
+h1{font-size:clamp(32px,8vw,46px);line-height:1.2;margin:0 0 4px;font-weight:700;text-wrap:balance}
+h2{font-size:24px;line-height:1.3;margin:40px 0 12px}h3{font-size:19px;line-height:1.4;margin:0}p{margin:0 0 10px}
+.s{color:var(--soft);font-size:15px}.p{background:var(--paper);border:1.5px solid var(--line);border-radius:6px;padding:18px}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:8px 18px;border:1.5px solid var(--mag);border-radius:6px;background:none;color:var(--mag);font-weight:600;cursor:pointer}
+button.m{background:var(--mag);color:var(--on)}button:hover{filter:brightness(1.12)}button:active{transform:translateY(1px)}button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+input:not([type=radio]),select,textarea{width:100%;min-height:46px;padding:8px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper)}
+textarea{min-height:150px;resize:vertical}label.f{display:block;font-weight:600;margin:14px 0 4px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row.b{justify-content:space-between}
+.strip{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.strip i{font-style:normal;font-size:13px;line-height:1;width:28px;height:28px;border:1.5px solid var(--mag);color:var(--mag);border-radius:50%;display:grid;place-items:center}
+.strip.t i{width:13px;height:13px;font-size:0}.strip.t{gap:4px;margin:8px 0 0}
+.strip i.on{background:var(--fill);border-color:var(--fill);color:var(--paper)}.strip i.ok{background:var(--ok);border-color:var(--ok);color:var(--paper)}.strip i.no{border-color:var(--bad);color:var(--bad);background:repeating-linear-gradient(45deg,transparent 0 3px,color-mix(in srgb,var(--bad) 35%,transparent) 3px 5px)}
+.list>div{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1.5px solid var(--line)}
+.list b.d{font-size:26px;line-height:1.1;color:var(--mag)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1.5px solid var(--line);margin-bottom:18px}
+#clock{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+fieldset{border:0;margin:0 0 16px}legend{float:left;width:100%;font-weight:600;font-size:18px;margin-bottom:10px;line-height:1.5}legend+*{clear:both}
+.o{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;min-height:48px;padding:6px 8px;border-radius:6px;cursor:pointer}
+.o:hover{background:color-mix(in srgb,var(--mag) 8%,transparent)}.o input{position:absolute;opacity:0}
+.o b{width:32px;height:32px;border:1.5px solid var(--mag);color:var(--mag);border-radius:50%;display:grid;place-items:center;font-size:15px;line-height:1}
+.o:has(:checked) b{background:var(--fill);border-color:var(--fill);color:var(--paper)}.o:has(:focus-visible){outline:3px solid var(--mag)}
+.o.r{cursor:default;color:var(--ok);font-weight:600}.o.r b{background:var(--ok);border-color:var(--ok);color:var(--paper)}.o.w{cursor:default;color:var(--bad)}.o.w b{border-color:var(--bad);color:var(--bad)}.o.n{cursor:default}
+.ex{border-top:1.5px solid var(--line);padding-top:10px;margin:10px 0 0}
+.big{font-size:clamp(64px,20vw,104px);line-height:1.1;font-weight:700;color:var(--mag);white-space:nowrap}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 4px;border-bottom:1.5px solid var(--line);text-align:left;overflow-wrap:anywhere}th{font-size:14px;color:var(--soft)}.r2{text-align:right;white-space:nowrap}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;padding-top:6px}
+.msg{font-weight:600;margin-top:10px;min-height:1.6em}pre{white-space:pre-wrap;font:inherit;font-size:15px;margin:0 0 10px}
+[hidden]{display:none!important}
+@media(max-width:460px){.list>div{grid-template-columns:52px minmax(0,1fr)}.list>div>:nth-child(3){grid-column:2;justify-self:start}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<main id="home"><h1>সংবিধান MCQ পরীক্ষা</h1><p class="s">বাংলাদেশের সংবিধানের ওপর প্রতিদিনের পরীক্ষা, সঙ্গে ব্যাখ্যা</p>
+<section class="p" style="margin-top:18px"><div id="today"></div>
+<label class="f" for="name">আপনার নাম</label><input id="name" maxlength="30" autocomplete="nickname" placeholder="যে নামে ফলাফল দেখাবে">
+<div class="row" style="margin-top:14px"><button class="m" id="go">পরীক্ষা শুরু</button><span class="msg" id="nm" style="margin:0" role="status"></span></div></section>
+<h2>সব পরীক্ষা</h2><div class="list" id="exams"></div>
+<section id="sb" hidden><h2>স্কোরবোর্ড</h2><div class="p"><label class="f" for="pick" style="margin-top:0">কোন পরীক্ষা</label><select id="pick"></select><div id="board" style="margin-top:12px"></div></div></section>
+<section id="admin" hidden><h2>আয়োজকের অংশ</h2><p class="s">স্কোরবোর্ড আর নতুন পরীক্ষা শুধু এই ডিভাইসের এই ব্রাউজারে থাকে।</p><div class="p">
+<h3>বন্ধুদের ফলাফল যোগ করুন</h3><p class="s">বন্ধুরা যে মেসেজ পাঠাবে, সেগুলো এখানে পেস্ট করুন। একসঙ্গে কয়েকটা দিলেও হবে।</p>
+<textarea id="codes" aria-label="ফলাফলের মেসেজ"></textarea><div class="row" style="margin-top:10px"><button class="m" id="addr">স্কোরবোর্ডে যোগ করুন</button></div><div class="msg" id="rm" role="status"></div>
+<details><summary>নতুন পরীক্ষা যোগ করুন</summary>
+<label class="f" for="et">পরীক্ষার নাম</label><input id="et" maxlength="80" placeholder="দিন ২: মূলনীতি, অনুচ্ছেদ ৮–২৫">
+<label class="f" for="eq">প্রশ্নগুলো পেস্ট করুন</label><pre class="s">১. প্রশ্ন
+ক) অপশন
+খ) অপশন
+গ) অপশন
+ঘ) অপশন
+উত্তর: খ
+ব্যাখ্যা: ছোট ব্যাখ্যা (না দিলেও চলবে)</pre>
+<textarea id="eq" style="min-height:240px"></textarea><div class="msg" id="em" role="status"></div><button class="m" id="adde" disabled>পরীক্ষা যোগ করুন</button>
+<p class="s" style="margin-top:10px">যোগ করার পর নতুন পেজ ডাউনলোড করে আগের index.html-এর জায়গায় আপলোড করুন। তখন বন্ধুরাও নতুন পরীক্ষা দেখবে।</p><button id="dl">নতুন পেজ ডাউনলোড করুন</button></details></div></section><p style="margin-top:40px"><a id="org" href="#organiser" style="color:var(--mag);display:inline-block;padding:10px 0">আয়োজকের অংশ খুলুন</a></p></main>
+<main id="exam" hidden><div class="bar"><div class="row b"><span id="clock" role="timer"></span><span id="cnt"></span><button class="m" id="sub">জমা দিন</button></div><div class="strip t" id="dots"></div></div><h2 id="xt" style="margin-top:0"></h2><form id="qs"></form><button class="m" id="sub2" style="width:100%">জমা দিন</button></main>
+<main id="res" hidden></main>
+<script>
+{
+const SRC='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]),L='কখগঘ',AB='abcd';
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('smcq-'+k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem('smcq-'+k,JSON.stringify(v))}catch{}};
+// Exams built into the page: everyone with the link sees these. q = [question, options, index of answer, explanation]
+const EXAMS=[{id:'day1',t:'দিন ১: প্রস্তাবনা ও অনুচ্ছেদ ১–৭',q:[
+['On which date was the Constitution adopted (গৃহীত) by the Constituent Assembly (গণপরিষদ)?',['26 March 1972','12 October 1972','4 November 1972','16 December 1972'],2,'গৃহীত হয় ৪ নভেম্বর ১৯৭২। বিল উত্থাপিত হয় ১২ অক্টোবর ১৯৭২, আর কার্যকর (came into force) হয় ১৬ ডিসেম্বর ১৯৭২।'],
+['Who chaired the Constitution Drafting Committee (খসড়া সংবিধান প্রণয়ন কমিটি) of 1972?',['Dr. Kamal Hossain','Tajuddin Ahmad','Justice Abu Sayeed Chowdhury','Syed Nazrul Islam'],0,'৩৪ সদস্যের কমিটির প্রধান ছিলেন ড. কামাল হোসেন। একমাত্র নারী সদস্য ছিলেন রাজিয়া বানু।'],
+['How many Articles (অনুচ্ছেদ) and Parts (ভাগ) does the Constitution have, by its main numbering?',['151 Articles, 10 Parts','153 Articles, 11 Parts','153 Articles, 12 Parts','155 Articles, 11 Parts'],1,'১৫৩টি অনুচ্ছেদ, ১১টি ভাগ। ২ক, ৪ক বা নবম-ক ভাগের মতো সংযোজনে মূল সংখ্যা বদলায় না।'],
+['Which Article deals with the state religion (রাষ্ট্রধর্ম)?',['Article 2','Article 2A','Article 8','Article 12'],1,'অনুচ্ছেদ ২ক, অষ্টম সংশোধনীতে (১৯৮৮) যুক্ত। অনুচ্ছেদ ১২ ধর্মনিরপেক্ষতা (secularism) নিয়ে।'],
+["How much of 'Amar Sonar Bangla' is the national anthem (জাতীয় সংগীত) under Article 4(1)?",['The first four lines','The first eight lines','The first ten lines','The whole song'],2,'অনুচ্ছেদ ৪(১) অনুযায়ী প্রথম দশ চরণ।'],
+['Match correctly: state language (রাষ্ট্রভাষা), capital (রাজধানী), citizenship (নাগরিকত্ব).',['Articles 3, 5, 6','Articles 3, 4, 5','Articles 2, 5, 7','Articles 4, 5, 6'],0,'অনুচ্ছেদ ৩ রাষ্ট্রভাষা, ৪ জাতীয় সংগীত, পতাকা ও প্রতীক, ৫ রাজধানী, ৬ নাগরিকত্ব।'],
+["'All powers in the Republic belong to the people' (প্রজাতন্ত্রের সকল ক্ষমতার মালিক জনগণ) is found in:",['Article 7(1)','Article 7(2)','Article 11','Article 1'],0,'৭(১) জনগণের ক্ষমতা। ৭(২) বলে সংবিধান সর্বোচ্চ আইন (supreme law), অসমঞ্জস আইন ততখানি বাতিল।'],
+["What is the position of Articles 7A and 7B after the Appellate Division's judgment of 9 July 2026?",['Both remain in force','Only 7A was struck down','Only 7B was struck down','The ruling striking down both was upheld'],3,'পঞ্চদশ সংশোধনীতে (২০১১) যুক্ত। হাইকোর্ট বিভাগ ১৭ ডিসেম্বর ২০২৪-এ দুটোই বাতিল করে, আপিল বিভাগ ৯ জুলাই ২০২৬-এ সেই রায় বহাল রাখে।'],
+['If the Bangla and English texts of the Constitution conflict (বিরোধ), which prevails (প্রাধান্য পাবে)?',['The English text','The Bangla text','Whichever the President chooses','Whichever the High Court Division chooses'],1,'অনুচ্ছেদ ১৫৩ অনুযায়ী বাংলা পাঠ প্রাধান্য পাবে।'],
+['Under Article 6(2), the people of Bangladesh are known as what by nation, and what by citizenship?',['Bangladeshi by nation, Bangalee by citizenship','Bangalee by both','Bangalee by nation, Bangladeshi by citizenship','Bangladeshi by both'],2,'জাতি হিসাবে বাঙালি, নাগরিক হিসাবে বাংলাদেশি। এই ভাষা এসেছে পঞ্চদশ সংশোধনীতে (২০১১)।']]},
+{id:'trial1',t:'ট্রায়াল: পুরো সংবিধান',q:[
+["রাষ্ট্র পরিচালনার মূলনীতি (Fundamental Principles of State Policy) সংবিধানের কোন ভাগে (Part) আছে?", ["প্রথম ভাগ", "দ্বিতীয় ভাগ", "তৃতীয় ভাগ", "চতুর্থ ভাগ"], 1, "দ্বিতীয় ভাগ, অনুচ্ছেদ ৮–২৫। তৃতীয় ভাগে মৌলিক অধিকার (Fundamental Rights)।"],
+["অনুচ্ছেদ ৮(১)-এর বর্তমান পাঠে চারটি মূলনীতি কোনগুলো?", ["জাতীয়তাবাদ, গণতন্ত্র, সাম্য, ন্যায়বিচার", "গণতন্ত্র, স্বাধীনতা, সাম্য, ধর্মনিরপেক্ষতা", "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র, ধর্মনিরপেক্ষতা", "সমাজতন্ত্র, মানবাধিকার, গণতন্ত্র, সাম্য"], 2, "Nationalism, socialism, democracy, secularism। পঞ্চদশ সংশোধনীতে (২০১১) এই চারটি ফিরে আসে।"],
+["নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথকীকরণের (separation of judiciary) কথা কোন অনুচ্ছেদে আছে?", ["অনুচ্ছেদ ২২", "অনুচ্ছেদ ২৫", "অনুচ্ছেদ ৯৪", "অনুচ্ছেদ ১১"], 0, "অনুচ্ছেদ ২২। এটা মূলনীতির অংশ। মাসদার হোসেন মামলার আলোচনাতেও এই অনুচ্ছেদ আসে।"],
+["'সকল নাগরিক আইনের দৃষ্টিতে সমান' (equality before law) কোন অনুচ্ছেদ?", ["অনুচ্ছেদ ২৬", "অনুচ্ছেদ ২৮", "অনুচ্ছেদ ৩১", "অনুচ্ছেদ ২৭"], 3, "অনুচ্ছেদ ২৭। অনুচ্ছেদ ২৮ ধর্ম, গোষ্ঠী, বর্ণ, নারী-পুরুষভেদ বা জন্মস্থানের কারণে বৈষম্য (discrimination) নিষিদ্ধ করে।"],
+["জীবন ও ব্যক্তি-স্বাধীনতার অধিকার (right to life and personal liberty) কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৩০", "অনুচ্ছেদ ৩২", "অনুচ্ছেদ ৩৪", "অনুচ্ছেদ ৩৬"], 1, "অনুচ্ছেদ ৩২। ৩৪ জবরদস্তি-শ্রম (forced labour) নিষিদ্ধ করে, ৩৬ চলাফেরার স্বাধীনতা (freedom of movement)।"],
+["গ্রেপ্তার ব্যক্তিকে কত সময়ের মধ্যে নিকটতম ম্যাজিস্ট্রেটের সামনে হাজির করতে হয় (যাত্রার সময় বাদে)?", ["১২ ঘণ্টা", "৪৮ ঘণ্টা", "২৪ ঘণ্টা", "৭২ ঘণ্টা"], 2, "অনুচ্ছেদ ৩৩(২) অনুযায়ী ২৪ ঘণ্টা। শত্রুদেশের নাগরিক ও নিবর্তনমূলক আটকের (preventive detention) ক্ষেত্রে এটা খাটে না।"],
+["চিন্তা, বিবেক ও বাক্-স্বাধীনতা (freedom of thought, conscience and speech) কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৩৯", "অনুচ্ছেদ ৩৭", "অনুচ্ছেদ ৪১", "অনুচ্ছেদ ৩৮"], 0, "অনুচ্ছেদ ৩৯। ৩৭ সমাবেশ (assembly), ৩৮ সংগঠন (association), ৪১ ধর্মীয় স্বাধীনতা (freedom of religion)।"],
+["রাষ্ট্রপতি (President) হতে ন্যূনতম বয়স কত?", ["২৫ বছর", "৩০ বছর", "৪০ বছর", "৩৫ বছর"], 3, "অনুচ্ছেদ ৪৮(৪) অনুযায়ী ৩৫ বছর। সংসদ-সদস্যের ২৫ বছরের সঙ্গে গুলিয়ে ফেলবেন না।"],
+["রাষ্ট্রপতির ক্ষমা প্রদর্শনের অধিকার (prerogative of mercy) কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৪৮", "অনুচ্ছেদ ৪৯", "অনুচ্ছেদ ৫১", "অনুচ্ছেদ ৫২"], 1, "অনুচ্ছেদ ৪৯। ৫১ রাষ্ট্রপতির দায়মুক্তি (immunity), ৫২ অভিশংসন (impeachment)।"],
+["মন্ত্রীদের মধ্যে সংসদ-সদস্য নন এমন ব্যক্তি (technocrat) সর্বোচ্চ কত অংশ হতে পারেন?", ["এক-পঞ্চমাংশ", "এক-চতুর্থাংশ", "এক-দশমাংশ", "এক-তৃতীয়াংশ"], 2, "অনুচ্ছেদ ৫৬(২): অন্তত নয়-দশমাংশ সংসদ-সদস্য থেকে, সর্বোচ্চ এক-দশমাংশ বাইরে থেকে।"],
+["অ্যাটর্নি-জেনারেল (Attorney-General) পদটি কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৬৪", "অনুচ্ছেদ ৬১", "অনুচ্ছেদ ৭৭", "অনুচ্ছেদ ১২৭"], 0, "অনুচ্ছেদ ৬৪। ৭৭ ন্যায়পাল (Ombudsman), ১২৭ মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রক (CAG)।"],
+["জাতীয় সংসদে প্রত্যক্ষ নির্বাচনের আসন ও নারীদের সংরক্ষিত আসন (reserved seats) কয়টি?", ["৩০০ ও ৩০", "৩০০ ও ৪৫", "৩৫০ ও ৫০", "৩০০ ও ৫০"], 3, "অনুচ্ছেদ ৬৫: ৩০০ + ৫০, মোট ৩৫০। পঞ্চদশ সংশোধনীতে সংরক্ষিত আসন ৪৫ থেকে ৫০ হয়।"],
+["নিজ দলের বিপক্ষে ভোট দিলে সংসদ-সদস্যের আসন শূন্য হওয়ার বিধান (floor crossing) কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৬৭", "অনুচ্ছেদ ৭০", "অনুচ্ছেদ ৭২", "অনুচ্ছেদ ৭৮"], 1, "অনুচ্ছেদ ৭০। দল থেকে পদত্যাগ করলে বা সংসদে দলের বিপক্ষে ভোট দিলে আসন শূন্য হয়।"],
+["সংসদের কোরাম (quorum) কত জনে হয়?", ["৫০ জন", "১০০ জন", "৬০ জন", "৭৫ জন"], 2, "অনুচ্ছেদ ৭৫(২) অনুযায়ী অন্তত ৬০ জন।"],
+["রাষ্ট্রপতির অধ্যাদেশ (Ordinance) জারির ক্ষমতা কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৯৩", "অনুচ্ছেদ ৮০", "অনুচ্ছেদ ৮৭", "অনুচ্ছেদ ৯১"], 0, "অনুচ্ছেদ ৯৩। সংসদ ভেঙে গেলে বা অধিবেশন না থাকলে জারি করা যায়। ৮০ আইন প্রণয়ন পদ্ধতি, ৮৭ বাজেট।"],
+["সুপ্রীম কোর্টের বিচারকরা কত বছর বয়স পর্যন্ত পদে থাকতে পারেন?", ["৬২ বছর", "৬৫ বছর", "৭০ বছর", "৬৭ বছর"], 3, "অনুচ্ছেদ ৯৬(১) অনুযায়ী ৬৭ বছর। চতুর্দশ সংশোধনীতে (২০০৪) ৬৫ থেকে ৬৭ হয়।"],
+["হাইকোর্ট বিভাগের রিট এখতিয়ার (writ jurisdiction) কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ৯৪", "অনুচ্ছেদ ১০২", "অনুচ্ছেদ ১০৬", "অনুচ্ছেদ ১১১"], 1, "অনুচ্ছেদ ১০২। ৯৪ সুপ্রীম কোর্ট প্রতিষ্ঠা, ১০৬ উপদেষ্টামূলক এখতিয়ার (advisory jurisdiction), ১১১ রায়ের বাধ্যবাধকতা (binding effect)।"],
+["নির্বাচন কমিশন (Election Commission) প্রতিষ্ঠার বিধান কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ১১৬", "অনুচ্ছেদ ১৩৭", "অনুচ্ছেদ ১১৮", "অনুচ্ছেদ ১২৭"], 2, "অনুচ্ছেদ ১১৮। ১৩৭ সরকারি কর্ম কমিশন (Public Service Commission)।"],
+["জরুরি অবস্থা ঘোষণার (Proclamation of Emergency) বিধান কোন অনুচ্ছেদে?", ["অনুচ্ছেদ ১৪১ক", "অনুচ্ছেদ ৬৩", "অনুচ্ছেদ ১৪৫ক", "অনুচ্ছেদ ৫৮ক"], 0, "অনুচ্ছেদ ১৪১ক, নবম-ক ভাগে। দ্বিতীয় সংশোধনীতে (১৯৭৩) যুক্ত। ৬৩ যুদ্ধ (war), ১৪৫ক আন্তর্জাতিক চুক্তি (treaties)।"],
+["অনুচ্ছেদ ১৪২ অনুযায়ী সংবিধান সংশোধনী বিল পাসে সংসদের কত ভোট লাগে?", ["উপস্থিত সদস্যের সংখ্যাগরিষ্ঠ", "উপস্থিত সদস্যের দুই-তৃতীয়াংশ", "মোট সদস্যের তিন-চতুর্থাংশ", "মোট সদস্যের দুই-তৃতীয়াংশ"], 3, "মোট সদস্য-সংখ্যার অন্তত দুই-তৃতীয়াংশ। 'মোট' আর 'উপস্থিত' শব্দ দুটো দিয়ে MCQ-তে ফাঁদ পাতা হয়।"]]}
+/*ADD*/];
+let extra=[],results=[],db=null,admin=false,dbState='wait',cur=null,ans=[],end=0,tick=0,arm=0,del='';
+const all=()=>[...EXAMS,...extra],find=id=>all().find(e=>e.id===id),mark=(e,a)=>e.q.reduce((n,q,i)=>n+(a[i]===q[2]),0),mins=e=>Math.max(5,Math.ceil(e.q.length*.6));
+const strip=(e,a,c='')=>`<div class="strip ${c}" aria-hidden="true">${e.q.map((q,i)=>`<i class="${a?(a[i]===q[2]?'ok':'no'):''}">${bn(i+1)}</i>`).join('')}</div>`;
+const show=v=>{for(const i of['home','exam','res'])$(i).hidden=i!==v;scrollTo(0,0)};
+function home(){const A=all(),t=A.at(-1),m=load('mine',{});
+ $('today').innerHTML=`<h3>${esc(t.t)}</h3><div class="s">${bn(t.q.length)}টি প্রশ্ন, সময় ${bn(mins(t))} মিনিট</div>${strip(t,m[t.id])}`;
+ $('exams').innerHTML=A.map(e=>{const a=m[e.id];return`<div><b class="d">${a?bn(mark(e,a)):bn(e.q.length)}<span class="s">${a?'/'+bn(e.q.length):'টি'}</span></b><div><h3>${esc(e.t)}</h3><div class="s">${a?'আপনার প্রথম ফলাফল':'এখনো দেননি'}</div></div><div class="row">${a?`<button data-see="${esc(e.id)}">উত্তর দেখুন</button>`:''}<button data-go="${esc(e.id)}">${a?'আবার দিন':'শুরু'}</button>${admin&&!EXAMS.includes(e)?`<button data-dele="${esc(e.id)}">${del===e.id?'সত্যিই মুছব?':'মুছুন'}</button>`:''}</div></div>`}).join('');
+ const p=$('pick').value;$('pick').innerHTML='<option value="">সব পরীক্ষা মিলিয়ে</option>'+A.map(e=>`<option value="${esc(e.id)}">${esc(e.t)}</option>`).join('');$('pick').value=find(p)?p:'';board()}
+function board(){const p=$('pick').value;if(dbState!=='ok'){$('board').innerHTML=`<p class="s">${dbState==='wait'?'স্কোরবোর্ড আসছে…':'স্কোরবোর্ড খোলা যায়নি।'}</p>`;return}
+ const g={};for(const r of results){const e=find(r.exam);if(!e||(p&&p!==r.exam)||typeof r.a!=='string')continue;const k=String(r.name).toLowerCase(),o=g[k]??={n:r.name,s:0,t:0,c:0,id:r.id};o.s+=mark(e,dec(r.a));o.t+=e.q.length;o.c++}
+ const R=Object.values(g).sort((a,b)=>b.s-a.s||a.t-b.t);
+ $('board').innerHTML=R.length?`<table><thead><tr><th>স্থান</th><th>নাম</th><th class="r2">নম্বর</th>${admin&&p?'<th></th>':''}</tr></thead><tbody>${R.map(o=>`<tr><td>${bn(1+R.filter(x=>x.s>o.s).length)}</td><td>${esc(o.n)}${p?'':`<div class="s">${bn(o.c)}টি পরীক্ষা</div>`}</td><td class="r2"><b>${bn(o.s)}</b>/${bn(o.t)}</td>${admin&&p?`<td class="r2"><button data-delr="${esc(o.id)}">${del===o.id?'সত্যিই মুছব?':'মুছুন'}</button></td>`:''}</tr>`).join('')}</tbody></table>`:`<p class="s">এখনো কোনো ফলাফল যোগ হয়নি।${admin?' পরীক্ষা দিয়ে নিজেরটা যোগ করুন, অথবা নিচে বন্ধুদের মেসেজ পেস্ট করুন।':''}</p>`}
+const enc=(e,a)=>e.q.map((_,i)=>AB[a[i]]??'-').join(''),dec=s=>[...s].map(c=>{const i=AB.indexOf(c);return i<0?null:i});
+function start(e,a,t){cur=e;ans=a||Array(e.q.length).fill(null);end=t||Date.now()+mins(e)*6e4;arm=0;$('xt').textContent=e.t;
+ $('qs').innerHTML=e.q.map((q,i)=>`<fieldset class="p"><legend>${bn(i+1)}. ${esc(q[0])}</legend><div>${q[1].map((o,j)=>`<label class="o"><input type="radio" name="q${i}" id="q${i}o${j}" value="${j}" ${ans[i]===j?'checked':''}><b>${L[j]}</b><span>${esc(o)}</span></label>`).join('')}</div></fieldset>`).join('');
+ show('exam');prog();clearInterval(tick);tick=setInterval(clock,500);clock();keep()}
+const keep=()=>{if(cur&&!cur.practice)save('draft',{id:cur.id,a:ans,end})};
+function clock(){const s=Math.max(0,Math.round((end-Date.now())/1e3));$('clock').textContent=bn(Math.floor(s/60))+':'+bn(String(s%60).padStart(2,'0'));if(!s)finish()}
+function prog(){const n=ans.filter(x=>x!=null).length;$('cnt').textContent=`${bn(n)}/${bn(ans.length)} দাগানো`;$('dots').innerHTML=ans.map(x=>`<i class="${x!=null?'on':''}"></i>`).join('');for(const b of['sub','sub2'])$(b).textContent='জমা দিন'}
+function trySub(){const n=ans.filter(x=>x==null).length;if(n&&!arm){arm=1;for(const b of['sub','sub2'])$(b).textContent=`${bn(n)}টা বাকি, তবু জমা?`;return}finish()}
+function finish(){clearInterval(tick);const e=cur,a=ans;save('draft',null);if(!e.practice){const m=load('mine',{});if(!m[e.id]){m[e.id]=a;save('mine',m)}}result(e,a)}
+const msgOf=(e,a)=>`সংবিধান MCQ, ${e.t}\n${who()}: ${bn(mark(e,a))}/${bn(e.q.length)}\n[${e.id}:${enc(e,a)}] ${who()}`,who=()=>$('name').value.trim()||'নামহীন';
+function result(e,a){const n=mark(e,a),w=e.q.length-n;cur=e;ans=a;
+ $('res').innerHTML=`<h1>${esc(who())}</h1><p class="s">${esc(e.t)}</p><div class="big">${bn(n)}/${bn(e.q.length)}</div>${strip(e,a)}<p>${w?`ভুল বা বাদ পড়েছে ${bn(w)}টি। নিচে সঠিক উত্তর ও ব্যাখ্যা আছে।`:'সবগুলো সঠিক।'}</p>
+ ${e.practice?'':`<div class="p"><h3>ফলাফল পাঠান</h3><p class="s">মেসেজটা কপি করে আয়োজককে বা গ্রুপে পাঠান। শেষ লাইনটা বদলাবেন না।</p><textarea id="msg" readonly aria-label="ফলাফলের মেসেজ" style="min-height:118px">${esc(msgOf(e,a))}</textarea><div class="row" style="margin-top:10px"><button class="m" id="copy">কপি করুন</button>${admin?'<button id="mine">স্কোরবোর্ডে যোগ করুন</button>':''}</div><div class="msg" id="cm" role="status"></div></div>`}
+ <div class="row" style="margin:18px 0"><button id="back">সব পরীক্ষা</button>${w?'<button class="m" id="again">ভুলগুলো আবার দিন</button>':''}</div>
+ ${e.q.map((q,i)=>`<div class="p" style="margin-bottom:16px"><h3>${bn(i+1)}. ${esc(q[0])}</h3><div style="margin-top:8px">${q[1].map((o,j)=>`<div class="o ${j===q[2]?'r':j===a[i]?'w':'n'}"><b>${L[j]}</b><span>${esc(o)}${j===q[2]?' (সঠিক)':j===a[i]?' (আপনার উত্তর)':''}</span></div>`).join('')}</div>${a[i]==null?'<p class="s">উত্তর দেননি</p>':''}${q[3]?`<p class="ex">${esc(q[3])}</p>`:''}</div>`).join('')}<button id="back2">সব পরীক্ষা</button>`;show('res')}
+const hash=s=>{let h=5381,k=7;for(const c of s){h=(h*33^c.codePointAt(0))>>>0;k=(k*131+c.codePointAt(0))>>>0}return h.toString(36)+k.toString(36)};
+async function addResults(txt,out){const M=[...txt.matchAll(/\[([\w-]+):([a-d-]+)\][ \t]*([^\n\r]+)/g)];let ok=0,dup=0,bad=0;
+ for(const[,id,a,nm]of M){const e=find(id),name=nm.trim().slice(0,30);if(!e||a.length!==e.q.length||!name){bad++;continue}const k=id+'-'+hash(name.toLowerCase());if(results.some(r=>r.id===k)){dup++;continue}
+  try{await db.doc('results/'+k).set({exam:id,a,name,at:Date.now()});results=[...results.filter(r=>r.id!==k),{id:k,exam:id,a,name}];ok++}catch{out.textContent='সেভ হয়নি। ব্রাউজারের private mode বন্ধ করে আবার চেষ্টা করুন।';return false}}
+ out.textContent=M.length?[ok&&`${bn(ok)}টি যোগ হয়েছে`,dup&&`${bn(dup)}টি আগে থেকেই আছে (প্রথমটাই থাকে)`,bad&&`${bn(bad)}টি মেলেনি`].filter(Boolean).join(', '):'মেসেজে ফলাফলের কোড পাওয়া যায়নি। শেষ লাইনসহ পুরো মেসেজ পেস্ট করুন।';board();return ok>0}
+function parse(t){const Q=[];let q=null,bad=[];const digits=s=>s.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d));
+ for(const raw of t.split(/\r?\n/)){const l=raw.replace(/\*\*/g,'').trim();if(!l)continue;let m;
+  if(m=l.match(/^(?:সঠিক উত্তর|উত্তর|answer|ans)\s*[:：ঃ-]\s*\(?([a-dক-ঘ])/i)){if(q){const c=m[1].toLowerCase();q[2]=AB.includes(c)?AB.indexOf(c):L.indexOf(c)}}
+  else if(m=l.match(/^(?:ব্যাখ্যা|explanation)\s*[:：ঃ-]\s*(.*)/i)){if(q)q[3]=m[1]}
+  else if(q&&(m=l.match(/^\(?([a-dক-ঘ])\s*[).।]\s*(.+)/i)))q[1].push(m[2]);
+  else if(m=digits(l).match(/^\d+\s*[).।]\s*/)){q=[l.slice(m[0].length),[],-1,''];Q.push(q)}
+  else if(q){if(q[2]>=0)q[3]+=(q[3]?' ':'')+l;else if(!q[1].length)q[0]+=' '+l;else q[1][q[1].length-1]+=' '+l}}
+ Q.forEach((x,i)=>{if(!x[0]||x[1].length!==4||x[2]<0)bad.push(i+1)});return{Q,bad}}
+function check(){const{Q,bad}=parse($('eq').value);$('em').textContent=!Q.length?($('eq').value.trim()?'কোনো প্রশ্ন পাওয়া যায়নি। ওপরের নিয়মে নম্বর দিয়ে লিখুন।':''):bad.length?`${bn(Q.length)}টি প্রশ্ন, সমস্যা আছে: ${bad.map(bn).join(', ')} নম্বরে (৪টি অপশন ও উত্তর চাই)`:`${bn(Q.length)}টি প্রশ্ন ঠিক আছে`;$('adde').disabled=!Q.length||bad.length>0||!$('et').value.trim();return Q}
+const begin=id=>{if(!$('name').value.trim()){$('nm').textContent='আগে নাম লিখুন';$('name').focus();return}start(find(id))};
+$('name').value=load('name','');$('name').oninput=()=>{save('name',$('name').value);$('nm').textContent=''};
+$('go').onclick=()=>begin(all().at(-1).id);$('pick').onchange=()=>{del='';board()};$('sub').onclick=$('sub2').onclick=trySub;$('qs').onsubmit=e=>e.preventDefault();
+$('qs').onchange=e=>{const t=e.target;ans[+t.name.slice(1)]=+t.value;arm=0;prog();keep()};$('et').oninput=$('eq').oninput=check;
+$('addr').onclick=async()=>{$('addr').disabled=true;if(await addResults($('codes').value,$('rm')))$('codes').value='';$('addr').disabled=false};
+$('adde').onclick=async()=>{const Q=check();$('adde').disabled=true;const at=Date.now(),id='x'+at.toString(36),d={t:$('et').value.trim(),at,q:JSON.stringify(Q)};
+ try{await db.doc('exams/'+id).set(d);$('et').value=$('eq').value='';$('em').textContent='পরীক্ষা যোগ হয়েছে।'}catch{$('em').textContent='সেভ হয়নি। আবার চেষ্টা করুন।';$('adde').disabled=false}};
+document.onclick=async ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go)begin(d.go);else if(d.see)result(find(d.see),load('mine',{})[d.see]);
+ else if(d.dele||d.delr){const k=d.dele||d.delr;if(del!==k){del=k;home();return}del='';try{await db.doc((d.dele?'exams/':'results/')+k).delete()}catch{b.textContent='মোছা যায়নি'}}
+ else if(b.id==='back'||b.id==='back2'){home();show('home')}
+ else if(b.id==='again'){const ix=cur.q.map((_,i)=>i).filter(i=>ans[i]!==cur.q[i][2]);start({id:'p',practice:1,t:'ভুলগুলো আবার: '+cur.t.replace(/^ভুলগুলো আবার: /,''),q:ix.map(i=>cur.q[i])})}
+ else if(b.id==='copy'){try{await navigator.clipboard.writeText($('msg').value);$('cm').textContent='কপি হয়েছে'}catch{$('msg').select();$('cm').textContent='লেখাটা সিলেক্ট করা আছে, চেপে ধরে কপি করুন'}}
+ else if(b.id==='mine')addResults($('msg').value,$('cm'))};
+home();
+const boot=s=>{const d=s?.id?s:load('draft',null),e=d&&find(d.id);if(e&&d.end>Date.now()&&d.a?.length===e.q.length)start(e,[...d.a],d.end)};
+boot();
+// Organiser data lives in this browser only
+const store={exams:load('db-exams',{}),results:load('db-results',{})};
+const put=(c,f)=>{const n={...store[c]};f(n);localStorage.setItem('smcq-db-'+c,JSON.stringify(n));store[c]=n;sync()};
+const sync=()=>{results=Object.entries(store.results).map(([id,d])=>({...d,id}));
+ extra=Object.entries(store.exams).filter(([id])=>!EXAMS.some(e=>e.id===id)).sort((a,b)=>a[1].at-b[1].at).map(([id,d])=>({id,t:d.t,q:JSON.parse(d.q)}));home()};
+db={doc:p=>{const[c,k]=p.split('/');return{set:async d=>put(c,n=>{n[k]=d}),delete:async()=>put(c,n=>{delete n[k]})}}};dbState='ok';
+const role=()=>{admin=location.hash==='#organiser';$('admin').hidden=$('sb').hidden=!admin;$('org').textContent=admin?'আয়োজকের অংশ বন্ধ করুন':'আয়োজকের অংশ খুলুন';$('org').href=admin?'#':'#organiser';home()};
+$('dl').onclick=()=>{const add=extra.map(e=>',\n'+JSON.stringify(e).replace(/</g,'\\u003c')).join(''),mk='/*AD'+'D*/',a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([SRC.replace(mk,()=>add+'\n'+mk)],{type:'text/html'}));a.download='index.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};
+addEventListener('hashchange',role);sync();role();
+}
+</script></body></html>
